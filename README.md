@@ -4,7 +4,7 @@ I'm a backend engineer and technical lead with 18+ years of software engineering
 
 My professional work focuses on distributed systems, backend and data platform architecture, and the evolution of complex production systems.
 
-In recent years, I've been working on ClickHouse-based analytical platforms, reliable event-driven integrations, automated data model validation, observability, and shared engineering tooling.
+In recent years, I've been working on ClickHouse-based analytical platforms, reliable event-driven integrations, observability, and shared engineering tooling.
 
 I combine hands-on development in PHP and Go with architectural responsibilities and technical leadership.
 
